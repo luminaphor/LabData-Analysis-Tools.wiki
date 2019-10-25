@@ -7,7 +7,8 @@ Oh no! Something terrible has occurred here!!!
 But really, you know those big orange signs that say "Under construction" or "roadwork ahead" or whatever?
 Maybe pretend you see one here? Pretty please?
 
-[Sure](https://github.com/luminaphor)
-Nope.
+->[Sure.](https://github.com/luminaphor)
+
+->[Nope.](https://github.com/luminaphor/LabData-Analysis-Tools/wiki/ooh-a-rebel)
 
 
